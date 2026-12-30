@@ -1,0 +1,30 @@
+.nav {
+  background-color: #1e293b;
+  color: #fff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: #555;
+  border-top: 1px solid #ddd;
+}
